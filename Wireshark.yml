@@ -1,5 +1,5 @@
 app: Wireshark
-# Test 4.6.4 - test
+# Test 4.6.9
 
 ingredients:
   #dist: focal # Ubuntu 20.04 LTS
