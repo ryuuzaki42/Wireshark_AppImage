@@ -3,10 +3,13 @@ app: Wireshark
 
 ingredients:
   #dist: focal # Ubuntu 20.04 LTS
-  dist: jammy # Ubuntu 22.04 LTS
+  #dist: jammy # Ubuntu 22.04 LTS
+  dist: noble # Ubuntu 24.04 LTS
   sources:
     #- deb http://archive.ubuntu.com/ubuntu/ focal main universe
-    - deb http://archive.ubuntu.com/ubuntu/ jammy main universe
+    #- deb http://archive.ubuntu.com/ubuntu/ jammy main universe
+    - deb http://archive.ubuntu.com/ubuntu/ noble main universe
+    noble
   ppas:
     - wireshark-dev/stable
   #packages:
