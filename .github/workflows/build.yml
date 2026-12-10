@@ -36,6 +36,14 @@ jobs:
     - name: Make AppImage
       run: |
         set -x
+
+        # Set pp2 as priority
+        sudo tee /etc/apt/preferences.d/prefer-wireshark-ppa >/dev/null <<'EOF'
+        Package: wireshark wireshark-* libwireshark* libwiretap* libwsutil* tshark
+        Pin: release o=LP-PPA-wireshark-dev-stable
+        Pin-Priority: 1001
+        EOF
+
         ./pkg2appimage-x86_64.AppImage Wireshark.yml
 
     - name: Get appimagetool
