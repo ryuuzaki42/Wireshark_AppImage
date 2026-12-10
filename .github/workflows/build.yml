@@ -14,16 +14,13 @@ jobs:
     # https://github.com/actions/runner-images
     #runs-on: ubuntu-latest # Not working with ubuntu-latest
     # Error: /lib/x86_64-linux-gnu/libgio-2.0.so.0: undefined symbol: g_module_open_full
-    runs-on: ubuntu-22.04
-    #runs-on: ubuntu-24.04
+    #runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
 
     steps:
     - uses: actions/checkout@v6
     - name: install fuse and libfuse2
       run: sudo apt install fuse libfuse2
-
-    - name: Install ImageMagick
-      run: sudo apt install imagemagick
 
     - name: Get pkg2appimage
       run: |
