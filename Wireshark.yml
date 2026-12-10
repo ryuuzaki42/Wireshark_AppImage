@@ -9,7 +9,7 @@ ingredients:
     #- deb http://archive.ubuntu.com/ubuntu/ focal main universe
     #- deb http://archive.ubuntu.com/ubuntu/ jammy main universe
     - deb http://archive.ubuntu.com/ubuntu/ noble main universe
-    noble
+
   ppas:
     - wireshark-dev/stable
   #packages:
